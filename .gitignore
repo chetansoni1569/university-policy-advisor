@@ -1,0 +1,23 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Local vector database & generated scratch artifacts
+vectorstore/
+
+# Confidential source corpus (excluded from distribution per document notice)
+data/*.pdf
+
+# OS files
+.DS_Store
